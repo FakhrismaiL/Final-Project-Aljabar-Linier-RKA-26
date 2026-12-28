@@ -8,13 +8,12 @@ Proyek akhir ini menganalisis faktor-faktor yang memengaruhi status pekerjaan da
 - **Estimasi Gaji:** Melatih model regresi pada lulusan yang bekerja untuk memprediksi `Salary` serta menganalisis residual dan signifikansi fitur.
 - **Analisis Sosiodemografis & Fitur:** Membandingkan tingkat pekerjaan berdasarkan tingkat pendidikan, bidang studi, kemampuan bahasa, jenis visa, peringkat universitas, wilayah studi, IPK, dan pengalaman magang.
 
-## Struktur Proyek
-- `notebooks/` — Notebook analisis dan pemodelan versi final.
-- `outputs/figures/` — Visualisasi hasil EDA dan evaluasi model.
-- `presentations/` — Slide presentasi akhir (PDF/PPT).
+## Struktur Repository
+- `data/dataset.csv` — Dataset yang dianalisis.
+- `international_graduates_employment_workbook_fixed.ipynb` — Notebook yang telah dianalisis + diperbaiki.
+- `README.md` — Penjelasan pemakaian repository.
 
 ## Cara Menjalankan
-1. Clone repository ini:
-   ```bash
-   git clone github.com/FakhrismaiL/Final-Project-Aljabar-Linier-RKA-26)
-   cd international-graduates-employment
+1. Buka Google Collab, **Select File > Open Notebook > GitHub**.
+2. Paste `https://github.com/FakhrismaiL/Final-Project-Aljabar-Linier-RKA-26`
+3. Select Notebook dan Run
