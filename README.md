@@ -16,5 +16,5 @@ Proyek akhir ini menganalisis faktor-faktor yang memengaruhi status pekerjaan da
 ## Cara Menjalankan
 1. Clone repository ini:
    ```bash
-   git clone <URL_GITHUB_KAMU>
+   git clone github.com/FakhrismaiL/Final-Project-Aljabar-Linier-RKA-26)
    cd international-graduates-employment
